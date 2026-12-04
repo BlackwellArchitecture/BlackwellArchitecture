@@ -28,6 +28,7 @@ I am a frontend and backend developer.
 4. **Fleasiovault** - Community driven asset information management platform
 5. **StackShot** - Lightweight desktop application built with Tauri 2 and Rust that replicates and extends Adobe Photoshop's Image Stack modes without needing Photoshop
 6. **NORTHSTAR Tools** - Browser based application for storing personalized tools publicly
+7. **Statica** - Visual Cryptography application that uses static noise to form a secret image
 
 ---
 
