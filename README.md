@@ -29,6 +29,7 @@ I am a frontend and backend developer.
 5. **StackShot** - Lightweight desktop application built with Tauri 2 and Rust that replicates and extends Adobe Photoshop's Image Stack modes without needing Photoshop
 6. **NORTHSTAR Tools** - Browser based application for storing personalized tools publicly
 7. **Statica** - Visual Cryptography application that uses static noise to form a secret image
+8. **Roblox Coordinate Trail** - A program that uses Roblox's coordinate console (Shift + F3 + 1) to draw out a live minimap and puts a trail on it (Btw this is respecting memory and doesn't tamper it or read it)
 
 ---
 
