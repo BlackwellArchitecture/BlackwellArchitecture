@@ -22,14 +22,16 @@ I am a frontend and backend developer.
 
 ### Projects
 
-1. **RoPysence** - Roblox-Discord Presence made with Python, open source project
-2. **Multi Video Syncer** - Syncs 2 videos or more (most preferably one with a POV) using anchor points and then plays a timeline with both POVs synced like watching a security camera
-3. **'Standalone' Discord Management Bot** - Manages and logs win messages across multiple servers
-4. **Fleasiovault** - Community driven asset information management platform
-5. **StackShot** - Lightweight desktop application built with Tauri 2 and Rust that replicates and extends Adobe Photoshop's Image Stack modes without needing Photoshop
-6. **NORTHSTAR Tools** - Browser based application for storing personalized tools publicly
-7. **Statica** - Visual Cryptography application that uses static noise to form a secret image
-8. **Roblox Coordinate Trail** - A program that uses Roblox's coordinate console (Shift + F3 + 1) to draw out a live minimap and puts a trail on it (Btw this is respecting memory and doesn't tamper it or read it)
+| Project | Description |
+| :--- | :--- |
+| **[RoPysence](https://github.com/BlackwellArchitecture/ropysence-blackwell)** | Roblox-Discord Presence made with Python, open source project. |
+| **[Multi Video Syncer](https://github.com/BlackwellArchitecture/Multi-video-syncer)** | Syncs 2 or more videos (most preferably one with a POV) using anchor points and plays a timeline with both POVs synced like watching a security camera. |
+| **'Standalone' Discord Management Bot** | Manages and logs win messages across multiple servers. |
+| **Fleasiovault** | Community-driven asset information management platform. |
+| **[StackShot](https://github.com/BlackwellArchitecture/StackShot)** | Lightweight desktop application built with Tauri 2 and Rust that replicates and extends Adobe Photoshop's Image Stack modes without needing Photoshop. |
+| **[NORTHSTAR Tools](https://github.com/BlackwellArchitecture/-NORTHSTAR-tools)** | Browser-based application for storing personalized tools publicly. |
+| **[Statica](https://github.com/BlackwellArchitecture/Statica)** | Visual cryptography application that uses static noise to form a secret image. |
+| **[Roblox Coordinate Trail](https://github.com/BlackwellArchitecture/Roblox-Coordinate-Trail)** | Uses Roblox's coordinate console (`Shift + F3 + 1`) to draw out a live minimap and put a trail on it (respects memory and doesn't tamper with or read it). |
 
 ---
 
