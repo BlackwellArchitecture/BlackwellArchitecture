@@ -29,7 +29,7 @@ I am a frontend and backend developer.
 | **'Standalone' Discord Management Bot** | Manages and logs win messages across multiple servers. |
 | **Fleasiovault** | Community-driven asset information management platform. |
 | **[StackShot](https://github.com/BlackwellArchitecture/StackShot)** | Lightweight desktop application built with Tauri 2 and Rust that replicates and extends Adobe Photoshop's Image Stack modes without needing Photoshop. |
-| **[NORTHSTAR Tools](https://github.com/BlackwellArchitecture/-NORTHSTAR-tools)** | Browser-based application for storing personalized tools publicly. |
+| **[NORTHSTAR Tools](https://northstartools.vercel.app/)** | Browser-based application for storing personalized tools publicly. |
 | **[Statica](https://github.com/BlackwellArchitecture/Statica)** | Visual cryptography application that uses static noise to form a secret image. |
 | **[Roblox Coordinate Trail](https://github.com/BlackwellArchitecture/Roblox-Coordinate-Trail)** | Uses Roblox's coordinate console (`Shift + F3 + 1`) to draw out a live minimap and put a trail on it (respects memory and doesn't tamper with or read it). |
 
