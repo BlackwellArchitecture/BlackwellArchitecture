@@ -24,7 +24,7 @@ I am a frontend and backend developer.
 
 | Project | Description |
 | :--- | :--- |
-| **[RoPysence](https://github.com/BlackwellArchitecture/ropysence-blackwell)** | Roblox-Discord Presence made with Python, open source project. |
+| **[RoPysence](https://github.com/codedcorerblx/ropysence)** | Roblox-Discord Presence made with Python, open source project. |
 | **[Multi Video Syncer](https://github.com/BlackwellArchitecture/Multi-video-syncer)** | Syncs 2 or more videos (most preferably one with a POV) using anchor points and plays a timeline with both POVs synced like watching a security camera. |
 | **'Standalone' Discord Management Bot** | Manages and logs win messages across multiple servers. |
 | **Fleasiovault** | Community-driven asset information management platform. |
