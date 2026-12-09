@@ -32,6 +32,7 @@ I am a frontend and backend developer.
 | **[NORTHSTAR Tools](https://northstartools.vercel.app/)** | Browser-based application for storing personalized tools publicly. |
 | **[Statica](https://github.com/BlackwellArchitecture/Statica)** | Visual cryptography application that uses static noise to form a secret image. |
 | **[Roblox Coordinate Trail](https://github.com/BlackwellArchitecture/Roblox-Coordinate-Trail)** | Uses Roblox's coordinate console (`Shift + F3 + 1`) to draw out a live minimap and put a trail on it (respects memory and doesn't tamper with or read it). |
+| **[Chroma Forever](https://github.com/BlackwellArchitecture/Chroma-Forever)** | Application used to chroma key GIFs and screenshots. Also has loop detection support for GIFs. |
 
 ---
 
