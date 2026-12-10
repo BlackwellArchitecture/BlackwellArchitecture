@@ -10,6 +10,16 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=BlackwellArchitecture&label=Profile+Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <a href="https://github.com/BlackwellArchitecture?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FBlackwellArchitecture&query=public_repos&label=Public%20Repos&color=0e75b6&style=flat" alt="Public Repos" />
+  </a>
+  <a href="https://github.com/BlackwellArchitecture">
+    <img src="https://img.shields.io/github/followers/BlackwellArchitecture?label=Follow&logo=github&color=0e75b6&style=flat" alt="Follow on GitHub" />
+  </a>
+  <a href="https://ikazune.vercel.app/">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Fikazune.vercel.app&label=Website&up_message=online&down_message=offline&style=flat" alt="Website Status" />
+  </a>
+  <img src="https://img.shields.io/discord/430213838802124802?logo=discord&logoColor=white&label=Discord&color=5865F2&style=flat" alt="Discord Online" />
 </p>
 
 ---
