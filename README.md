@@ -34,15 +34,15 @@ I am a frontend and backend developer.
 
 | Project | Description |
 | :--- | :--- |
-| **[RoPysence](https://github.com/codedcorerblx/ropysence)** | Roblox-Discord Presence made with Python, open source project. |
-| **[Multi Video Syncer](https://github.com/BlackwellArchitecture/Multi-video-syncer)** | Syncs 2 or more videos (most preferably one with a POV) using anchor points and plays a timeline with both POVs synced like watching a security camera. |
-| **'Standalone' Discord Management Bot** | Manages and logs win messages across multiple servers. |
-| **Fleasiovault** | Community-driven asset information management platform. |
-| **[StackShot](https://github.com/BlackwellArchitecture/StackShot)** | Lightweight desktop application built with Tauri 2 and Rust that replicates and extends Adobe Photoshop's Image Stack modes without needing Photoshop. |
-| **[NORTHSTAR Tools](https://northstartools.vercel.app/)** | Browser-based application for storing personalized tools publicly. |
-| **[Statica](https://github.com/BlackwellArchitecture/Statica)** | Visual cryptography application that uses static noise to form a secret image. |
-| **[Roblox Coordinate Trail](https://github.com/BlackwellArchitecture/Roblox-Coordinate-Trail)** | Uses Roblox's coordinate console (`Shift + F3 + 1`) to draw out a live minimap and put a trail on it (respects memory and doesn't tamper with or read it). |
-| **[Chroma Forever](https://github.com/BlackwellArchitecture/Chroma-Forever)** | Application used to chroma key GIFs and screenshots. Also has loop detection support for GIFs. |
+| <img src="images/icons/ropysence.png" width="22" height="22" align="absmiddle" alt="RoPysence" />&nbsp; **[RoPysence](https://github.com/codedcorerblx/ropysence)** | Roblox-Discord Presence made with Python, open source project. |
+| <img src="images/icons/software.svg" width="22" height="22" align="absmiddle" alt="Multi Video Syncer" />&nbsp; **[Multi Video Syncer](https://github.com/BlackwellArchitecture/Multi-video-syncer)** | Syncs 2 or more videos (most preferably one with a POV) using anchor points and plays a timeline with both POVs synced like watching a security camera. |
+| <img src="images/icons/discord-bot.svg" width="22" height="22" align="absmiddle" alt="Discord Bot" />&nbsp; **'Standalone' Discord Management Bot** | Manages and logs win messages across multiple servers. |
+| <img src="images/icons/fleasiovault.png" width="22" height="22" align="absmiddle" alt="Fleasiovault" />&nbsp; **Fleasiovault** | Community-driven asset information management platform. |
+| <img src="images/icons/stackshot.png" width="22" height="22" align="absmiddle" alt="StackShot" />&nbsp; **[StackShot](https://github.com/BlackwellArchitecture/StackShot)** | Lightweight desktop application built with Tauri 2 and Rust that replicates and extends Adobe Photoshop's Image Stack modes without needing Photoshop. |
+| <img src="images/icons/northstar-tools.png" width="22" height="22" align="absmiddle" alt="NORTHSTAR Tools" />&nbsp; **[NORTHSTAR Tools](https://northstartools.vercel.app/)** | Browser-based application for storing personalized tools publicly. |
+| <img src="images/icons/statica.png" width="22" height="22" align="absmiddle" alt="Statica" />&nbsp; **[Statica](https://github.com/BlackwellArchitecture/Statica)** | Visual cryptography application that uses static noise to form a secret image. |
+| <img src="images/icons/roblox-coordinate-trail.png" width="22" height="22" align="absmiddle" alt="Roblox Coordinate Trail" />&nbsp; **[Roblox Coordinate Trail](https://github.com/BlackwellArchitecture/Roblox-Coordinate-Trail)** | Uses Roblox's coordinate console (`Shift + F3 + 1`) to draw out a live minimap and put a trail on it (respects memory and doesn't tamper with or read it). |
+| <img src="images/icons/software.svg" width="22" height="22" align="absmiddle" alt="Chroma Forever" />&nbsp; **[Chroma Forever](https://github.com/BlackwellArchitecture/Chroma-Forever)** | Application used to chroma key GIFs and screenshots. Also has loop detection support for GIFs. |
 
 ---
 

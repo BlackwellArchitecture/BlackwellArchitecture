@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Software Application">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B3648"/>
+      <stop offset="100%" stop-color="#1B222D"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <!-- Window Frame -->
+  <rect x="4" y="8" width="56" height="48" rx="10" fill="url(#bg)" stroke="#4B5B76" stroke-width="2"/>
+  <!-- Title Bar -->
+  <path d="M5 18a9 9 0 0 1 9-9h36a9 9 0 0 1 9 9v4H5v-4z" fill="url(#bar)"/>
+  <!-- Window Controls -->
+  <circle cx="14" cy="15.5" r="2.2" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="21.5" cy="15.5" r="2.2" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="29" cy="15.5" r="2.2" fill="#FFFFFF" opacity="0.45"/>
+  <!-- Code / App Symbol inside Window -->
+  <path fill="none" stroke="#93C5FD" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M24 33l-7 6 7 6M40 33l7 6-7 6M34.5 31l-5 16"/>
+</svg>
