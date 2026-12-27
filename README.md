@@ -11,15 +11,15 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=BlackwellArchitecture&label=Profile+Views&color=0e75b6&style=flat" alt="Profile Views" />
   <a href="https://github.com/BlackwellArchitecture?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FBlackwellArchitecture&query=public_repos&label=Public%20Repos&color=0e75b6&style=flat" alt="Public Repos" />
+    <img src="https://custom-icon-badges.demolab.com/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FBlackwellArchitecture&query=public_repos&label=Public%20Repos&color=0e75b6&style=flat" alt="Public Repos" />
   </a>
   <a href="https://github.com/BlackwellArchitecture">
-    <img src="https://img.shields.io/github/followers/BlackwellArchitecture?label=Follow&logo=github&color=0e75b6&style=flat" alt="Follow on GitHub" />
+    <img src="https://custom-icon-badges.demolab.com/github/followers/BlackwellArchitecture?label=Follow&logo=github&color=0e75b6&style=flat" alt="Follow on GitHub" />
   </a>
   <a href="https://ikazune.vercel.app/">
-    <img src="https://img.shields.io/website?url=https%3A%2F%2Fikazune.vercel.app&label=Website&up_message=online&down_message=offline&style=flat" alt="Website Status" />
+    <img src="https://custom-icon-badges.demolab.com/website?url=https%3A%2F%2Fikazune.vercel.app&label=Website&up_message=online&down_message=offline&style=flat" alt="Website Status" />
   </a>
-  <img src="https://img.shields.io/discord/430213838802124802?logo=discord&logoColor=white&label=Discord&color=5865F2&style=flat" alt="Discord Online" />
+  <img src="https://custom-icon-badges.demolab.com/discord/430213838802124802?logo=discord&logoColor=white&label=Discord&color=5865F2&style=flat" alt="Discord Online" />
 </p>
 
 ---
@@ -77,7 +77,7 @@
 </p>
 
 <p align="center">
-  <img src="https://ghchart.xqsit94.in/dark:default/BlackwellArchitecture" alt="GitHub Contribution Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BlackwellArchitecture&bg_color=00000000&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&hide_border=true" alt="GitHub Contribution Graph" width="100%" />
 </p>
 
 ---
